@@ -1,11 +1,17 @@
 {
-  "checked": "14.12.2026",
+  "checked": "21.12.2026",
   "deadline": {
     "date": "31.12.2026",
     "title": "Pajisja me POS/POI – afati i fundit",
     "url": "https://www.tatime.gov.al/d/8/45/45/1984/pajisja-me-pos-poi-31-dhjetor-2026-afati-i-fundit"
   },
   "items": [
+    {
+      "source": "IEKA",
+      "date": "13.11.2026",
+      "title": "Asambleja e Përgjithshme e Anëtarëve të IEKA-s – 15 dhjetor 2026",
+      "url": "https://ieka.al/sq/asambleja-e-pergjithshme-e-anetareve-te-ieka-s-15-dhjetor-2026"
+    },
     {
       "source": "BMP",
       "date": "13.11.2026",
@@ -29,12 +35,6 @@
       "date": "2026",
       "title": "Deklaratë Publike e IEKA-s mbi Paketën Fiskale 2027",
       "url": "https://ieka.al/sq/deklarate-publike-mbi-pakten-fiskale-2027"
-    },
-    {
-      "source": "BMP",
-      "date": "16.10.2026",
-      "title": "Njoftim për shtyrjen e datës së provimit “Procedurat e punës për auditimin e pasqyrave financiare, sipas kërkesave të Standardeve Ndërkombëtare të Auditimit”",
-      "url": "https://bmp.al/2026/10/16/njoftim-per-shtyrjen-e-dates-se-provimit-procedurat-e-punes-per-auditimin-e-pasqyrave-financiare-sipas-kerkesave-te-standardeve-nderkombetare-te-auditimit/"
     },
     {
       "source": "Tatime",
